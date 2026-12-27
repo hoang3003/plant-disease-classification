@@ -7,3 +7,6 @@ data/processed_rgb/
 data/.processed_rgb_staging/
 data/.processed_rgb_backup/
 outputs/results/.processed_data_staging.csv
+
+.ipynb_checkpoints/
+.ruff_cache/
